@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Home | <%=  title %></title>
+</head>
+<body>
+   <div>
+      <% messages.map((message, index) => { %> 
+         <ul>
+            <li><%= message.text %></li>
+            <li><%= message.user %></li>
+            <li><%= message.added %></li>
+            <a href="/message/<%= index %>">Open the message</a>
+         </ul>
+   <%  }) %>
+   </div>
+</body>
+</html>
